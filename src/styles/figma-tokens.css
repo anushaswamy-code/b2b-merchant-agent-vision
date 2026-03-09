@@ -1,0 +1,330 @@
+/**
+ * Figma MCP Dev Mode — node 29:54153
+ * Exact values from get_variable_defs. No approximation.
+ */
+
+:root {
+  /* Colors (Figma MCP get_variable_defs) */
+  --slds-g-color-surface-1: #ffffff;
+  --slds-g-color-surface-2: #f3f3f3;
+  --slds-g-color-surface-container-1: #ffffff;
+  --slds-g-color-surface-container-2: #f3f3f3;
+  --slds-g-color-on-surface-1: #5c5c5c;
+  --slds-g-color-on-surface-2: #2e2e2e;
+  --slds-g-color-on-surface-3: #03234d;
+  --slds-g-color-accent-1: #066afe;
+  --slds-g-color-accent-2: #0250d9;
+  --slds-g-color-brand-base-95: #edf4ff;
+  --slds-g-color-border-1: #c9c9c9;
+  --slds-g-color-border-2: #5c5c5c;
+  --slds-g-color-neutral-base-50: #747474;
+  --slds-g-color-neutral-base-80: #c9c9c9;
+  --slds-g-color-on-disabled-2: #939393;
+
+  /* Spacing (Figma MCP — padding/spacing-*) */
+  --slds-g-spacing-0: 0px;
+  --slds-g-spacing-1: 4px;
+  --slds-g-spacing-2: 8px;
+  --slds-g-spacing-3: 12px;
+  --slds-g-spacing-4: 16px;
+  --slds-g-spacing-6: 24px;
+
+  /* Radius (Figma MCP — slds-g-radius-border-*) */
+  --slds-g-radius-border-1: 4px;
+  --slds-g-radius-border-2: 8px;
+  --slds-g-radius-border-4: 20px;
+  --slds-g-radius-border-circle: 9999px;
+
+  /* Sizing (Figma MCP — slds-g-sizing-*) */
+  --slds-g-sizing-3: 8px;
+  --slds-g-sizing-5: 16px;
+  --slds-g-sizing-7: 24px;
+  --slds-g-sizing-11: 64px;
+  --slds-g-sizing-border-1: 1px;
+
+  /* Layout from Figma MCP sizing/spacing only (no guessed px) */
+  --figma-layout-sidebar-width: calc(14 * var(--slds-g-sizing-5));
+  --figma-layout-panel-width: calc(20 * var(--slds-g-sizing-5));
+  --figma-layout-header-height: calc(2 * var(--slds-g-spacing-6) + var(--slds-g-spacing-2));
+  --figma-layout-search-height: calc(var(--slds-g-sizing-7) + var(--slds-g-spacing-3));
+  --figma-layout-dropdown-height: calc(var(--slds-g-sizing-7) + var(--slds-g-spacing-3));
+  --figma-layout-task-row-min-height: calc(2 * var(--slds-g-spacing-6) + 2 * var(--slds-g-spacing-4));
+  --figma-layout-illustration-size: calc(2 * var(--slds-g-sizing-11) + var(--slds-g-sizing-7));
+  --figma-layout-btn-height: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-6));
+  --figma-layout-input-height: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-6) + var(--slds-g-spacing-2));
+
+  /* Typography (Figma MCP — font/family/base, font/scale/*, Body/Titles) */
+  --slds-g-font-family-base: "SF Pro", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --slds-g-font-scale-neg-1: 12px;
+  --slds-g-font-scale-base: 13px;
+  --slds-g-font-scale-1: 14px;
+  --slds-g-font-scale-2: 16px;
+  --slds-g-font-scale-3: 20px;
+  --slds-g-font-scale-5: 28px;
+  --slds-g-line-height-neg-1: 17px;
+  --slds-g-line-height-base: 18px;
+  --slds-g-line-height-1: 19px;
+  --slds-g-line-height-2: 22px;
+  --slds-g-line-height-3: 28px;
+  --slds-g-line-height-5: 35px;
+  --slds-g-font-weight-4: 400;
+  --slds-g-font-weight-6: 590;
+
+  /* Success / Display (Figma MCP node 10:13512) */
+  --slds-g-color-on-success-1: #056764;
+  --slds-g-color-success-container-1: #acf3e4;
+  --slds-g-font-scale-7: 40px;
+  --slds-g-line-height-7: 50px;
+  --slds-g-font-weight-3: 274;
+
+  /* Shadow — box-shadow/1 - down (Figma MCP exact) */
+  --slds-g-shadow-down: 0 0 1.49px rgba(0, 0, 0, 0.09), 0 1.4px 1.5px rgba(0, 0, 0, 0.09), 0 -1px 1px rgba(0, 0, 0, 0.04);
+  /* Shadow/Elevation/3 - left (panel) — exact Dev Mode */
+  --shadows-level-312: rgba(0, 0, 0, 0.14);
+  --shadows-level-3-3: rgba(0, 0, 0, 0.08);
+  --figma-panel-agentforce-shadow: 0 0 7px 0 var(--shadows-level-312), -5px 0 5px 0 var(--shadows-level-312), 1px 0 2px 0 var(--shadows-level-3-3);
+}
+
+/* Base app — Body/font-scale-base/Regular */
+.figma-app {
+  font-family: var(--slds-g-font-family-base);
+  font-size: var(--slds-g-font-scale-base);
+  line-height: var(--slds-g-line-height-base);
+  font-weight: var(--slds-g-font-weight-4);
+  color: var(--slds-g-color-on-surface-2);
+  background-color: var(--slds-g-color-surface-2);
+}
+
+/* Card — surface-1, radius-2, border-1, box-shadow/1 down */
+.figma-card {
+  background-color: var(--slds-g-color-surface-1);
+  border: var(--slds-g-sizing-border-1) solid var(--slds-g-color-border-1);
+  border-radius: var(--slds-g-radius-border-2);
+  box-shadow: var(--slds-g-shadow-down);
+}
+
+.figma-shadow-card {
+  box-shadow: var(--slds-g-shadow-down);
+}
+
+/* Top nav — Figma 50:25089 (exact tokens only) */
+.figma-nav-top {
+  background-color: var(--slds-g-color-surface-1);
+  /* box-shadow/1 - down */
+  box-shadow: 0 -1px 1px 0 rgba(0, 0, 0, 0.05), 0 1.4px 1.5px 0 rgba(0, 0, 0, 0.09), 0 0 1.49px 0 rgba(0, 0, 0, 0.09);
+}
+.figma-nav-top-row1 {
+  padding-left: var(--slds-g-spacing-6);
+  padding-right: var(--slds-g-spacing-6);
+  padding-top: var(--slds-g-spacing-3);
+  padding-bottom: var(--slds-g-spacing-3);
+  gap: var(--slds-g-spacing-3);
+}
+.figma-nav-top-search {
+  height: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-4));
+  padding-left: var(--slds-g-spacing-3);
+  padding-right: var(--slds-g-spacing-3);
+  border: var(--slds-g-sizing-border-1) solid var(--slds-g-color-border-1);
+  border-radius: var(--slds-g-radius-border-circle);
+  background-color: var(--slds-g-color-surface-1);
+}
+.figma-nav-top-pill {
+  height: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-4));
+  padding-left: var(--slds-g-spacing-3);
+  padding-right: var(--slds-g-spacing-2);
+  border: var(--slds-g-sizing-border-1) solid var(--slds-g-color-border-1);
+  border-radius: var(--slds-g-radius-border-circle);
+  background-color: var(--slds-g-color-surface-1);
+  color: var(--slds-g-color-on-surface-1);
+}
+.figma-nav-top-icon-btn {
+  width: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-4));
+  height: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-4));
+  border-radius: var(--slds-g-radius-border-circle);
+  color: var(--slds-g-color-on-surface-1);
+}
+.figma-nav-top-mascot {
+  background-color: transparent;
+  color: inherit;
+  border-radius: var(--slds-g-radius-border-circle);
+  width: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-4));
+  height: calc(var(--slds-g-sizing-5) + var(--slds-g-spacing-4));
+  font-size: var(--slds-g-font-scale-1);
+  font-weight: var(--slds-g-font-weight-6);
+}
+.figma-nav-top-row2 {
+  border-top: var(--slds-g-sizing-border-1) solid var(--slds-g-color-border-1);
+  padding-left: var(--slds-g-spacing-6);
+  padding-right: var(--slds-g-spacing-6);
+  padding-top: var(--slds-g-spacing-2);
+  padding-bottom: var(--slds-g-spacing-2);
+  gap: var(--slds-g-spacing-3);
+}
+.figma-nav-top-commerce {
+  font-size: var(--slds-g-font-scale-1);
+  color: var(--slds-g-color-on-surface-3);
+}
+.figma-nav-top-store {
+  font-size: var(--slds-g-font-scale-1);
+  font-weight: var(--slds-g-font-weight-6);
+  color: var(--slds-g-color-accent-2);
+  border-bottom: calc(2 * var(--slds-g-sizing-border-1)) solid var(--slds-g-color-accent-2);
+  padding-bottom: var(--slds-g-spacing-1);
+}
+
+/* Active nav — accent-2 left bar + brand-base-95 fill, accent-2 text */
+.figma-nav-active {
+  background-color: var(--slds-g-color-brand-base-95);
+  color: var(--slds-g-color-accent-2);
+  border-left: 4px solid var(--slds-g-color-accent-2);
+  border-radius: 0;
+}
+.figma-nav-active svg {
+  color: var(--slds-g-color-accent-2);
+}
+
+/* Store dropdown — surface-1, border-1, radius-1 */
+.figma-dropdown {
+  background-color: var(--slds-g-color-surface-1);
+  border: var(--slds-g-sizing-border-1) solid var(--slds-g-color-border-1);
+  border-radius: var(--slds-g-radius-border-1);
+}
+
+/* Nav panel — radius-2 right edge, Shadow/Elevation/3 left */
+.figma-nav-panel {
+  border-radius: 0 var(--slds-g-radius-border-2) var(--slds-g-radius-border-2) 0;
+  box-shadow: var(--slds-g-shadow-elevation-3-left);
+}
+
+/* Search — radius-4 (pill), border-1, surface-2 */
+.figma-input-search {
+  background-color: var(--slds-g-color-surface-2);
+  border: var(--slds-g-sizing-border-1) solid var(--slds-g-color-border-1);
+  border-radius: var(--slds-g-radius-border-4);
+}
+
+/* Agentforce panel — surface-container-1, Shadow/Elevation/3 - left; all sections same width */
+.figma-panel-agentforce {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  background: var(--slds-g-color-surface-container-1);
+  /* Shadow/Elevation/3 - left */
+  box-shadow: 0 0 7px 0 var(--shadows-level-312, rgba(0, 0, 0, 0.14)), -5px 0 5px 0 var(--shadows-level-312, rgba(0, 0, 0, 0.14)), 1px 0 2px 0 var(--shadows-level-3-3, rgba(0, 0, 0, 0.08));
+}
+.figma-panel-agentforce > * {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Middle section must not exceed panel width (match header/footer) */
+.figma-agentforce-middle {
+  max-width: 100%;
+}
+
+/* Suggested buttons — surface-1, accent-2 text, radius-4 (pill), border accent-2 */
+.figma-btn-pill {
+  border-radius: var(--slds-g-radius-border-4);
+  border: var(--slds-g-sizing-border-1) solid var(--slds-g-color-accent-2);
+  background-color: var(--slds-g-color-surface-1);
+  color: var(--slds-g-color-accent-2);
+}
+
+/* Composer input — surface-1, border-1, radius-4 */
+.figma-input-composer {
+  background-color: var(--slds-g-color-surface-1);
+  border: var(--slds-g-sizing-border-1) solid var(--slds-g-color-border-1);
+  border-radius: var(--slds-g-radius-border-4);
+}
+
+.figma-btn-collapse {
+  background-color: transparent;
+}
+
+input::placeholder {
+  color: var(--slds-g-color-on-surface-1);
+}
+
+/* Typography utilities from Figma MCP */
+.slds-font-scale-neg-1 { font-size: var(--slds-g-font-scale-neg-1); line-height: var(--slds-g-line-height-neg-1); }
+.slds-font-scale-base { font-size: var(--slds-g-font-scale-base); line-height: var(--slds-g-line-height-base); }
+.slds-font-scale-1 { font-size: var(--slds-g-font-scale-1); line-height: var(--slds-g-line-height-1); }
+.slds-font-scale-2 { font-size: var(--slds-g-font-scale-2); line-height: var(--slds-g-line-height-2); }
+.slds-font-scale-3 { font-size: var(--slds-g-font-scale-3); line-height: var(--slds-g-line-height-3); }
+.slds-font-scale-5 { font-size: var(--slds-g-font-scale-5); line-height: var(--slds-g-line-height-5); }
+.slds-font-weight-4 { font-weight: var(--slds-g-font-weight-4); }
+.slds-font-weight-6 { font-weight: var(--slds-g-font-weight-6); }
+
+/* Agent Recommendations — Figma 59:97718 */
+.agent-recommendations {
+  padding: 0;
+}
+.agent-recommendations-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--slds-g-spacing-1);
+}
+.agent-recommendations-item {
+  margin: 0;
+}
+.agent-recommendations-link {
+  display: flex;
+  align-items: center;
+  gap: var(--slds-g-spacing-2);
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-size: var(--slds-g-font-scale-1);
+  line-height: var(--slds-g-line-height-1);
+  color: var(--slds-g-color-accent-2);
+  text-decoration: none;
+  border-radius: var(--slds-g-radius-border-1);
+}
+.agent-recommendations-link:hover {
+  color: var(--slds-g-color-accent-1);
+}
+.agent-recommendations-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--slds-g-color-accent-2);
+}
+.agent-recommendations-link:hover .agent-recommendations-icon {
+  color: var(--slds-g-color-accent-1);
+}
+.agent-recommendations-text {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* AI recommendation CTA button — Figma 61:99931 */
+.cta-btn-ai-recommendation {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--slds-g-radius-border-4);
+  background: linear-gradient(135deg, #e8eeff 0%, #f5f0ff 50%, #fef3f8 100%);
+  border: 1px solid rgba(2, 80, 217, 0.15);
+  color: var(--slds-g-color-accent-2);
+  box-shadow: 0 2px 8px rgba(2, 80, 217, 0.08);
+  cursor: pointer;
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.cta-btn-ai-recommendation:hover {
+  box-shadow: 0 4px 12px rgba(2, 80, 217, 0.12);
+  border-color: rgba(2, 80, 217, 0.25);
+}
+.cta-btn-ai-recommendation .cta-btn-ai-recommendation__icon {
+  color: var(--slds-g-color-accent-2);
+}
